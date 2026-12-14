@@ -1,0 +1,66 @@
+// iconos de linea hechos a mano en svg (sin librerias)
+// uso: <Icono37svg nombre37icono="bolsa" />
+const trazos37iconos = {
+  bolsa: "M6 7h12l-1 13H7L6 7Z M9 7a3 3 0 0 1 6 0",
+  "bolsa-mas": "M6 7h12l-1 13H7L6 7Z M9 7a3 3 0 0 1 6 0 M12 11v5 M9.5 13.5h5",
+  usuario: "M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8Z M4 21a8 8 0 0 1 16 0",
+  luna: "M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z",
+  sol: "M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8Z M12 2v2 M12 20v2 M4.9 4.9l1.4 1.4 M17.7 17.7l1.4 1.4 M2 12h2 M20 12h2 M4.9 19.1l1.4-1.4 M17.7 6.3l1.4-1.4",
+  menu: "M4 7h16 M4 12h16 M4 17h16",
+  cerrar: "M6 6l12 12 M18 6L6 18",
+  mas: "M12 5v14 M5 12h14",
+  menos: "M5 12h14",
+  "flecha-der": "M5 12h14 M13 6l6 6-6 6",
+  "flecha-izq": "M19 12H5 M11 6l-6 6 6 6",
+  "flecha-abajo": "M6 9l6 6 6-6",
+  editar: "M4 20h4L19 9l-4-4L4 16v4Z",
+  borrar: "M5 7h14 M10 7V4h4v3 M7 7l1 13h8l1-13",
+  salir: "M15 4h4v16h-4 M10 8l-4 4 4 4 M6 12h10",
+  resumen: "M4 4h7v7H4z M13 4h7v4h-7z M13 10h7v10h-7z M4 13h7v7H4z",
+  caja: "M3 8l9-5 9 5v8l-9 5-9-5V8Z M3 8l9 5 9-5 M12 13v8",
+  recibo: "M6 3h12v18l-3-2-3 2-3-2-3 2V3Z M9 8h6 M9 12h6",
+  calendario: "M4 6h16v14H4z M4 10h16 M8 3v4 M16 3v4",
+  tienda: "M4 9l1-5h14l1 5 M4 9v11h16V9 M4 9h16 M10 20v-6h4v6",
+  candado: "M6 11h12v9H6z M8 11V8a4 4 0 0 1 8 0v3",
+  buscar: "M11 18a7 7 0 1 0 0-14 7 7 0 0 0 0 14Z M20 20l-4-4",
+  reloj: "M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18Z M12 7v5l3 2",
+  lugar: "M12 21s7-6.5 7-12a7 7 0 0 0-14 0c0 5.5 7 12 7 12Z M12 11a2 2 0 1 0 0-4 2 2 0 0 0 0 4Z",
+  ticket: "M3 8a2 2 0 0 0 0 4 2 2 0 0 1 0 4v2h18v-2a2 2 0 0 1 0-4 2 2 0 0 0 0-4V6H3v2Z M14 6v12",
+  correo: "M3 6h18v12H3z M3 7l9 6 9-6",
+  telefono: "M5 3h4l2 5-3 2a11 11 0 0 0 6 6l2-3 5 2v4a2 2 0 0 1-2 2A17 17 0 0 1 3 5a2 2 0 0 1 2-2Z",
+  dinero: "M3 7h18v10H3z M12 14.5a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5Z M6 10v4 M18 10v4",
+  alerta: "M12 4 2 20h20L12 4Z M12 10v4 M12 17h.01",
+  info: "M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18Z M12 11v5 M12 8h.01",
+  mensaje: "M4 5h16v11H8l-4 4V5Z",
+  estrella: "M12 3l2.6 5.6 6.1.7-4.5 4.2 1.2 6L12 16.6 6.6 19.5l1.2-6L3.3 9.3l6.1-.7L12 3Z",
+  etiqueta: "M3 12V4h8l10 10-8 8L3 12Z M7.5 8.5h.01",
+  camion: "M3 6h11v10H3z M14 10h4l3 3v3h-7 M7 19a2 2 0 1 0 0-4 2 2 0 0 0 0 4Z M17 19a2 2 0 1 0 0-4 2 2 0 0 0 0 4Z",
+  pregunta: "M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18Z M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .9-1 1.6v.6 M12 17h.01",
+  auricular: "M4 14v-2a8 8 0 0 1 16 0v2 M4 14h3v6H4z M17 14h3v6h-3z",
+  tarjeta: "M3 6h18v12H3z M3 10h18 M7 15h4",
+  qr: "M4 4h6v6H4z M14 4h6v6h-6z M4 14h6v6H4z M14 14h2v2h-2z M18 14h2 M14 18h2 M18 18h2v2",
+  banco: "M3 10l9-6 9 6 M5 10v8 M9.5 10v8 M14.5 10v8 M19 10v8 M3 20h18",
+  billete: "M2 7h20v10H2z M12 14a2 2 0 1 0 0-4 2 2 0 0 0 0 4Z",
+  personas: "M9 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6Z M3 20a6 6 0 0 1 12 0 M16 5a3 3 0 0 1 0 6 M18 14a5 5 0 0 1 3 6",
+  camara: "M4 4h16v16H4z M12 16a4 4 0 1 0 0-8 4 4 0 0 0 0 8Z M17 7h.01",
+  musica: "M9 18V5l10-2v13 M9 18a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z M19 16a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z",
+  play: "M3 6h18v12H3z M10 9v6l5-3-5-3Z",
+  movil: "M7 2h10v20H7z M11 18h2",
+  uva: "M12 5c0-1.5 1-3 3-3 M9 8a2 2 0 1 0 4 0 2 2 0 0 0-4 0Z M13 8a2 2 0 1 0 4 0 2 2 0 0 0-4 0Z M11 12a2 2 0 1 0 4 0 2 2 0 0 0-4 0Z M7 12a2 2 0 1 0 4 0 2 2 0 0 0-4 0Z M9 16a2 2 0 1 0 4 0 2 2 0 0 0-4 0Z M11 20a2 2 0 1 0 2-2",
+  copa: "M7 3h10c0 5-2 8-5 8s-5-3-5-8Z M12 11v9 M8 21h8",
+  termometro: "M10 14V5a2 2 0 0 1 4 0v9a4 4 0 1 1-4 0Z M12 9v7",
+  cubiertos: "M7 3v8 M5 3v4a2 2 0 0 0 4 0V3 M7 11v10 M17 3c-2 0-3 2-3 5s1 4 3 4v9",
+  regalo: "M4 10h16v10H4z M3 7h18v3H3z M12 7v13 M12 7c-1-3-5-4-5-1.5S10 7 12 7Z M12 7c1-3 5-4 5-1.5S14 7 12 7Z",
+  filtro: "M4 5h16l-6 7v6l-4 2v-8L4 5Z",
+  check: "M5 12l5 5 9-10",
+  ojo: "M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12Z M12 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6Z",
+  escudo: "M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6l8-3Z M9 12l2 2 4-4",
+};
+
+export default function Icono37svg({ nombre37icono }) {
+  return (
+    <svg className="icono37linea" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+      <path d={trazos37iconos[nombre37icono]} />
+    </svg>
+  );
+}

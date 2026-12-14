@@ -1,0 +1,541 @@
+/* estilos generales: los usan la tienda y el panel
+   1. colores y letras   2. base   3. botones   4. formularios   5. etiquetas y mensajes
+   para cambiar colores o letras, toca solo la parte 1 */
+
+/* 1. colores y letras */
+:root {
+  /* colores de la marca (no cambian) */
+  --color37sangre: #710919; /* vino tinto, color principal */
+  --color37oscuro: #3a030d;
+  --color37vivo: #a9142e;
+  --color37rosa: #ef8a91; /* punto del logo */
+  --color37espuma: #f7cdd6; /* rosa espuma, modo claro */
+  --color37ciruela: #4a0f1c;
+  --color37crema: #fdeff2;
+  --color37tinta: #251b1c;
+  --color37oro: #d8c77b; /* vinos blancos */
+
+  --color37exito: #2f7d5b;
+  --color37aviso: #a86412;
+  --color37error: #b3261e;
+
+  /* letras */
+  --letra37titulo: "Italiana", Georgia, "Times New Roman", serif;
+  --letra37texto: "DM Sans Variable", "DM Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  /* forma */
+  --radio37chico: 6px;
+  --radio37medio: 14px;
+  --radio37redondo: 999px;
+  --sombra37suave: 0 18px 40px rgba(33, 16, 20, 0.16);
+  --ancho37maximo: 1240px;
+}
+
+/* modo blanca (claro) = rosa espuma, contrasta con el modo tinta (oscuro) */
+:root,
+[data-modo37color="blanca"] {
+  --color37fondo: #fadde4;
+  --color37tarjeta: #fdeff2;
+  --color37suave: #f4c8d3;
+  --color37texto: #3b1620;
+  --color37gris: #7a5560;
+  --color37linea: rgba(113, 9, 25, 0.2);
+  --color37acento: #710919;
+  --color37contraste: #fff8ef;
+  --color37enlace: #8c1230;
+  --hero37fondo: #f7cdd6;
+  --hero37texto: #4a0f1c;
+  --hero37formauno: #ee9fb2;
+  --hero37formados: #ffe9d6;
+  --pie37fondo: #3b1620;
+  --pie37texto: #f6e4e8;
+  color-scheme: light;
+}
+
+/* modo tinta (oscuro) = vinos tintos */
+[data-modo37color="tinta"] {
+  --color37fondo: #1c1214;
+  --color37tarjeta: #2a1b1e;
+  --color37suave: #3a2529;
+  --color37texto: #f4efe7;
+  --color37gris: #c4b3b0;
+  --color37linea: rgba(244, 239, 231, 0.14);
+  --color37acento: #a9142e;
+  --color37contraste: #fff8ef;
+  --color37enlace: #ef8a91;
+  --hero37fondo: #710919;
+  --hero37texto: #fff8ef;
+  --hero37formauno: #c32942;
+  --hero37formados: #e12943;
+  --pie37fondo: #120b0c;
+  --pie37texto: #e9ded4;
+  --color37exito: #7fd1a8;
+  --color37aviso: #f0b462;
+  --color37error: #ff8a80;
+  color-scheme: dark;
+}
+
+/* 2. base */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+html {
+  scroll-behavior: smooth;
+}
+body {
+  min-width: 320px;
+  margin: 0;
+  font: 400 1rem/1.6 var(--letra37texto);
+  color: var(--color37texto);
+  background: var(--color37fondo);
+  transition: background-color 600ms ease, color 600ms ease;
+}
+h1,
+h2,
+h3 {
+  margin: 0 0 0.5em;
+  font-family: var(--letra37titulo);
+  font-weight: 400;
+  line-height: 1;
+  letter-spacing: -0.02em;
+}
+h1 {
+  font-size: clamp(3.25rem, 7vw, 6.5rem);
+}
+h2 {
+  font-size: clamp(2.25rem, 4.5vw, 3.5rem);
+}
+h3 {
+  font-size: 1.75rem;
+}
+p {
+  margin: 0 0 1em;
+  max-width: 68ch;
+}
+a {
+  color: var(--color37enlace);
+  text-decoration: none;
+}
+a:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+img {
+  max-width: 100%;
+  display: block;
+}
+button,
+input,
+select,
+textarea {
+  font: inherit;
+  color: inherit;
+}
+button {
+  cursor: pointer;
+}
+button:disabled {
+  cursor: not-allowed;
+  opacity: 0.5;
+}
+:focus-visible {
+  outline: 2px solid var(--color37enlace);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+.contenedor37ancho {
+  width: min(var(--ancho37maximo), 100% - 40px);
+  margin-inline: auto;
+}
+.texto37suave {
+  color: var(--color37gris);
+}
+.oculto37lector {
+  position: absolute !important;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+.icono37linea {
+  width: 1.15em;
+  height: 1.15em;
+  flex: none;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.6;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  vertical-align: -0.2em;
+}
+.marca37logo {
+  font-family: var(--letra37titulo);
+  font-size: 1.8rem;
+  letter-spacing: 0.12em;
+  color: inherit;
+}
+.marca37logo:hover {
+  text-decoration: none;
+}
+.marca37logo span {
+  color: var(--color37rosa);
+}
+[data-modo37color="blanca"] .marca37logo span {
+  color: var(--color37vivo);
+}
+
+/* contenido que solo se ve en un modo */
+[data-modo37color="tinta"] .solo37blanca,
+[data-modo37color="blanca"] .solo37tinta {
+  display: none !important;
+}
+
+/* 3. botones */
+.boton37base {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 46px;
+  padding: 0 22px;
+  font-size: 0.875rem;
+  font-weight: 600;
+  border: 1px solid transparent;
+  border-radius: var(--radio37redondo);
+  text-decoration: none;
+  transition: background 250ms ease, color 250ms ease, border-color 250ms ease, transform 150ms ease;
+}
+.boton37base:hover {
+  text-decoration: none;
+}
+.boton37base:active:not(:disabled) {
+  transform: scale(0.97);
+}
+.boton37primario {
+  color: var(--color37contraste);
+  background: var(--color37acento);
+}
+.boton37primario:hover:not(:disabled) {
+  color: var(--color37contraste);
+  background: var(--color37oscuro);
+}
+.boton37linea {
+  color: inherit;
+  background: transparent;
+  border-color: currentColor;
+}
+.boton37linea:hover {
+  background: var(--color37suave);
+}
+.boton37peligro {
+  color: #fff;
+  background: var(--color37error);
+}
+.boton37chico {
+  min-height: 38px;
+  padding: 0 16px;
+}
+.boton37bloque {
+  width: 100%;
+}
+.boton37icono {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-width: 44px;
+  min-height: 44px;
+  padding: 0 12px;
+  font-size: 0.875rem;
+  color: inherit;
+  background: transparent;
+  border: 1px solid transparent;
+  border-radius: var(--radio37redondo);
+  transition: border-color 250ms ease;
+}
+.boton37icono:hover {
+  border-color: currentColor;
+  text-decoration: none;
+}
+.boton37icono .icono37linea {
+  width: 1.2rem;
+  height: 1.2rem;
+}
+.contador37numero {
+  display: inline-grid;
+  place-items: center;
+  min-width: 22px;
+  height: 22px;
+  padding: 0 6px;
+  font-size: 0.75rem;
+  border: 1px solid currentColor;
+  border-radius: var(--radio37redondo);
+}
+.enlace37flecha {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  padding-block: 8px;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: inherit;
+  border-bottom: 1px solid currentColor;
+  transition: gap 250ms ease;
+}
+.enlace37flecha:hover {
+  gap: 20px;
+  text-decoration: none;
+}
+
+/* control de cantidad: - 1 + */
+.cantidad37control {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+.cantidad37control span {
+  min-width: 24px;
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+}
+.cantidad37control button {
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  padding: 0;
+  color: inherit;
+  background: none;
+  border: 1px solid var(--color37linea);
+  border-radius: 50%;
+}
+.cantidad37control button:hover:not(:disabled) {
+  border-color: currentColor;
+}
+
+/* 4. formularios */
+.campo37form {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 18px;
+}
+.campo37etiqueta {
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+.control37campo {
+  width: 100%;
+  min-height: 48px;
+  padding: 10px 14px;
+  color: var(--color37texto);
+  background: var(--color37tarjeta);
+  border: 1px solid var(--color37linea);
+  border-radius: var(--radio37chico);
+}
+.control37campo:focus {
+  outline: none;
+  border-color: var(--color37enlace);
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--color37enlace) 22%, transparent);
+}
+textarea.control37campo {
+  min-height: 140px;
+  resize: vertical;
+}
+.control37redondo {
+  min-height: 44px;
+  border-radius: var(--radio37redondo);
+}
+.ayuda37texto {
+  font-size: 0.75rem;
+  color: var(--color37gris);
+}
+.casilla37form {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  margin-bottom: 18px;
+  font-size: 0.875rem;
+}
+.casilla37form input {
+  width: 18px;
+  height: 18px;
+  margin-top: 2px;
+  accent-color: var(--color37acento);
+}
+.campos37dos {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0 16px;
+}
+.campos37tres {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0 16px;
+}
+
+/* 5. etiquetas y mensajes */
+.estado37etiqueta {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 3px 10px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  white-space: nowrap;
+  border: 1px solid currentColor;
+  border-radius: var(--radio37redondo);
+}
+.estado37etiqueta::before {
+  content: "";
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: currentColor;
+}
+.estado37exito {
+  color: var(--color37exito);
+}
+.estado37aviso {
+  color: var(--color37aviso);
+}
+.estado37error {
+  color: var(--color37error);
+}
+.estado37neutro {
+  color: var(--color37gris);
+}
+
+.mensaje37caja {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  max-width: none;
+  margin: 0 0 20px;
+  padding: 12px 16px;
+  font-size: 0.875rem;
+  border-left: 3px solid currentColor;
+  border-radius: var(--radio37chico);
+}
+.mensaje37caja .icono37linea {
+  margin-top: 2px;
+}
+.mensaje37caja span {
+  color: var(--color37texto);
+}
+.mensaje37ok {
+  color: var(--color37exito);
+  background: color-mix(in srgb, var(--color37exito) 10%, var(--color37tarjeta));
+}
+.mensaje37error {
+  color: var(--color37error);
+  background: color-mix(in srgb, var(--color37error) 9%, var(--color37tarjeta));
+}
+.mensaje37info {
+  color: var(--color37enlace);
+  background: var(--color37tarjeta);
+}
+
+.vacio37caja {
+  padding: 48px 24px;
+  text-align: center;
+  color: var(--color37gris);
+  border: 1px dashed var(--color37linea);
+  border-radius: var(--radio37medio);
+}
+.vacio37caja .boton37base {
+  margin-top: 14px;
+}
+
+.aviso37flotante {
+  position: fixed;
+  left: 50%;
+  bottom: 32px;
+  z-index: 1100;
+  max-width: calc(100% - 32px);
+  padding: 12px 20px;
+  color: var(--color37contraste);
+  background: var(--color37tinta);
+  border-radius: var(--radio37redondo);
+  box-shadow: var(--sombra37suave);
+  opacity: 0;
+  pointer-events: none;
+  transform: translate(-50%, 20px);
+  transition: opacity 250ms ease, transform 250ms ease;
+}
+[data-modo37color="tinta"] .aviso37flotante {
+  color: var(--color37tinta);
+  background: var(--color37crema);
+}
+.aviso37flotante.esta37visible {
+  opacity: 1;
+  transform: translate(-50%, 0);
+}
+
+.lista37simple {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.lista37simple li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 0;
+  border-bottom: 1px solid var(--color37linea);
+}
+.lista37simple small {
+  display: block;
+  font-size: 0.75rem;
+  color: var(--color37gris);
+}
+
+/* listones por precio (bronce, plata, oro, platino) */
+.liston37bronce {
+  background: linear-gradient(90deg, #6b3d19, #a8642f 30%, #f0b98a 50%, #cd8a4f 70%, #7a4a22);
+}
+.liston37plata {
+  background: linear-gradient(90deg, #7c8288, #b5bbc1 30%, #ffffff 50%, #d9dde1 70%, #8d939a);
+}
+.liston37oro {
+  background: linear-gradient(90deg, #7a5810, #c9971f 30%, #fbe39a 50%, #d9a93a 70%, #8a6514);
+}
+.liston37platino {
+  background: linear-gradient(90deg, #8a9ea8, #c3d3da 25%, #ffffff 45%, #e6eef2 55%, #b8ccd5 75%, #8a9ea8);
+  background-size: 100% 200%;
+  animation: brillo37platino 3.5s ease-in-out infinite;
+}
+@keyframes brillo37platino {
+  50% {
+    filter: brightness(1.15);
+  }
+}
+
+@media (max-width: 860px) {
+  .ocultar37movil {
+    display: none;
+  }
+}
+@media (max-width: 560px) {
+  .campos37dos,
+  .campos37tres {
+    grid-template-columns: 1fr;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

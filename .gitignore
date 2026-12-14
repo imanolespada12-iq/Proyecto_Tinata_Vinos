@@ -1,0 +1,6 @@
+node_modules/
+.next/
+datos/base.json
+.env*.local
+
+datos/vivo.json
