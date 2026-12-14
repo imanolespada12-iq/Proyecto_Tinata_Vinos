@@ -1,0 +1,811 @@
+{
+  "vinos": [
+    {
+      "id": 1,
+      "nombre": "Sangre Noble",
+      "tipo": "Tinto",
+      "region": "Valle de Uco",
+      "uva": "Malbec",
+      "anio": 2020,
+      "precio": 480,
+      "stock": 24,
+      "nota": "Granate profundo",
+      "color": "#6c0716",
+      "sensacion": "profundo",
+      "oferta": 0,
+      "recomendado": true,
+      "imagen": "https://images.unsplash.com/photo-1555813456-a7f1fed567c5?auto=format&fit=crop&w=600&q=70",
+      "descripcion": "Sabe a frutos negros y ciruela. Termina con un toque de cacao.",
+      "activo": true
+    },
+    {
+      "id": 2,
+      "nombre": "Umbral",
+      "tipo": "Tinto",
+      "region": "Ribera del Duero",
+      "uva": "Tempranillo",
+      "anio": 2019,
+      "precio": 640,
+      "stock": 8,
+      "nota": "Rubí oscuro",
+      "color": "#8f122a",
+      "sensacion": "sedoso",
+      "oferta": 15,
+      "recomendado": false,
+      "imagen": "https://images.unsplash.com/photo-1582673937754-8d0cfed5dcc9?auto=format&fit=crop&w=600&q=70",
+      "descripcion": "18 meses en barrica de roble francés. Suave, con sabor a especias.",
+      "activo": true
+    },
+    {
+      "id": 3,
+      "nombre": "Altura 1.800",
+      "tipo": "Tinto",
+      "region": "Tarija",
+      "uva": "Tannat",
+      "anio": 2021,
+      "precio": 260,
+      "stock": 40,
+      "nota": "Púrpura intenso",
+      "color": "#5a0a22",
+      "sensacion": "profundo",
+      "oferta": 0,
+      "recomendado": true,
+      "imagen": "https://images.unsplash.com/photo-1553514460-59632be5ddfe?auto=format&fit=crop&w=600&q=70",
+      "descripcion": "Uva de altura, con mucho cuerpo. Va bien con carne a la parrilla.",
+      "activo": true
+    },
+    {
+      "id": 4,
+      "nombre": "Cinti Viejo",
+      "tipo": "Tinto",
+      "region": "Valle de Cinti",
+      "uva": "Negra criolla",
+      "anio": 2018,
+      "precio": 340,
+      "stock": 15,
+      "nota": "Teja brillante",
+      "color": "#9c3b2a",
+      "sensacion": "sedoso",
+      "oferta": 10,
+      "recomendado": false,
+      "imagen": "https://images.unsplash.com/photo-1684397805372-985594f1fb68?auto=format&fit=crop&w=600&q=70",
+      "descripcion": "Hecho con parras de más de 100 años del valle de Cinti. Ligero y frutal.",
+      "activo": true
+    },
+    {
+      "id": 5,
+      "nombre": "Noche de Barrica",
+      "tipo": "Tinto",
+      "region": "Tarija",
+      "uva": "Cabernet Sauvignon",
+      "anio": 2020,
+      "precio": 720,
+      "stock": 5,
+      "nota": "Granate con reflejos violeta",
+      "color": "#4a0614",
+      "sensacion": "profundo",
+      "oferta": 0,
+      "recomendado": true,
+      "imagen": "https://images.unsplash.com/photo-1661584255293-6ff59ad17e3b?auto=format&fit=crop&w=600&q=70",
+      "descripcion": "Es el vino que más tiempo reposa. Sabe a cuero, tabaco y frutos negros.",
+      "activo": true
+    },
+    {
+      "id": 6,
+      "nombre": "Fogón",
+      "tipo": "Tinto",
+      "region": "Tarija",
+      "uva": "Syrah",
+      "anio": 2022,
+      "precio": 190,
+      "stock": 30,
+      "nota": "Rojo cereza",
+      "color": "#a01c33",
+      "sensacion": "ligero",
+      "oferta": 20,
+      "recomendado": false,
+      "imagen": "https://images.unsplash.com/photo-1659393975815-73f5e53fc115?auto=format&fit=crop&w=600&q=70",
+      "descripcion": "Joven y fácil de tomar. Bueno para una reunión de amigos.",
+      "activo": true
+    },
+    {
+      "id": 7,
+      "nombre": "Marea Clara",
+      "tipo": "Blanco",
+      "region": "Rías Baixas",
+      "uva": "Albariño",
+      "anio": 2023,
+      "precio": 320,
+      "stock": 30,
+      "nota": "Dorado pálido",
+      "color": "#d8c77b",
+      "sensacion": "ligero",
+      "oferta": 0,
+      "recomendado": true,
+      "imagen": "https://images.unsplash.com/photo-1601816528212-453a79a2a32a?auto=format&fit=crop&w=600&q=70",
+      "descripcion": "Cítrico y algo salado. Va bien con pescado y mariscos.",
+      "activo": true
+    },
+    {
+      "id": 8,
+      "nombre": "Cielo Mineral",
+      "tipo": "Blanco",
+      "region": "Mendoza",
+      "uva": "Chardonnay",
+      "anio": 2022,
+      "precio": 380,
+      "stock": 4,
+      "nota": "Paja cristalino",
+      "color": "#e6da9f",
+      "sensacion": "sedoso",
+      "oferta": 0,
+      "recomendado": false,
+      "imagen": "https://images.unsplash.com/photo-1631941896866-5a6f46f64c05?auto=format&fit=crop&w=600&q=70",
+      "descripcion": "Cuerpo suave. Sabe a manzana verde y un poco de vainilla.",
+      "activo": true
+    },
+    {
+      "id": 9,
+      "nombre": "Moscatel de Altura",
+      "tipo": "Blanco",
+      "region": "Valle de Cinti",
+      "uva": "Moscatel de Alejandría",
+      "anio": 2023,
+      "precio": 230,
+      "stock": 26,
+      "nota": "Verde limón",
+      "color": "#ebe6a8",
+      "sensacion": "ligero",
+      "oferta": 15,
+      "recomendado": false,
+      "imagen": "https://images.unsplash.com/photo-1599113656124-b96bf21e30d3?auto=format&fit=crop&w=600&q=70",
+      "descripcion": "Con mucho aroma a flores, durazno y uva fresca.",
+      "activo": true
+    },
+    {
+      "id": 10,
+      "nombre": "Pétalo",
+      "tipo": "Rosado",
+      "region": "Tarija",
+      "uva": "Syrah",
+      "anio": 2024,
+      "precio": 210,
+      "stock": 22,
+      "nota": "Salmón suave",
+      "color": "#e39a94",
+      "sensacion": "ligero",
+      "oferta": 0,
+      "recomendado": true,
+      "imagen": "https://images.unsplash.com/photo-1713774786490-33f59949ac86?auto=format&fit=crop&w=600&q=70",
+      "descripcion": "Sabe a frutilla y frambuesa. Fresco, seco y fácil de tomar.",
+      "activo": true
+    },
+    {
+      "id": 11,
+      "nombre": "Flor de Valle",
+      "tipo": "Rosado",
+      "region": "Tarija",
+      "uva": "Garnacha",
+      "anio": 2024,
+      "precio": 240,
+      "stock": 18,
+      "nota": "Rosa frambuesa",
+      "color": "#d9707f",
+      "sensacion": "ligero",
+      "oferta": 10,
+      "recomendado": false,
+      "imagen": "https://images.unsplash.com/photo-1552847584-d940b3dab6d6?auto=format&fit=crop&w=600&q=70",
+      "descripcion": "Rosado con más cuerpo. Va bien con comida picante.",
+      "activo": true
+    },
+    {
+      "id": 12,
+      "nombre": "Burbuja Alta",
+      "tipo": "Espumante",
+      "region": "Tarija",
+      "uva": "Chardonnay",
+      "anio": 2023,
+      "precio": 290,
+      "stock": 12,
+      "nota": "Oro con perlaje",
+      "color": "#e8d690",
+      "sensacion": "ligero",
+      "oferta": 0,
+      "recomendado": true,
+      "imagen": "https://images.unsplash.com/photo-1643618829236-a23857519fb6?auto=format&fit=crop&w=600&q=70",
+      "descripcion": "Hecho por método tradicional. Burbuja fina y sabor a pan tostado.",
+      "activo": true
+    },
+    {
+      "id": 13,
+      "nombre": "Brindis Rosé",
+      "tipo": "Espumante",
+      "region": "Tarija",
+      "uva": "Pinot noir",
+      "anio": 2023,
+      "precio": 420,
+      "stock": 0,
+      "nota": "Rosa pálido",
+      "color": "#f0b8b0",
+      "sensacion": "ligero",
+      "oferta": 0,
+      "recomendado": false,
+      "imagen": "https://images.unsplash.com/photo-1580657274234-7339717f4541?auto=format&fit=crop&w=600&q=70",
+      "descripcion": "Espumante rosado para brindar en fechas especiales.",
+      "activo": true
+    }
+  ],
+  "pedidos": [
+    {
+      "id": 1021,
+      "fecha": "2026-11-28",
+      "id37usuario": 3,
+      "cliente": "Luis Fernández",
+      "items": [
+        {
+          "id37vino": 6,
+          "nombre": "Fogón",
+          "precio": 190,
+          "cantidad": 2
+        }
+      ],
+      "total": 380,
+      "estado": "Pendiente"
+    },
+    {
+      "id": 1020,
+      "fecha": "2026-11-26",
+      "id37usuario": 2,
+      "cliente": "Ana Rojas",
+      "items": [
+        {
+          "id37vino": 10,
+          "nombre": "Pétalo",
+          "precio": 210,
+          "cantidad": 2
+        },
+        {
+          "id37vino": 12,
+          "nombre": "Burbuja Alta",
+          "precio": 290,
+          "cantidad": 1
+        }
+      ],
+      "total": 710,
+      "estado": "Pendiente"
+    },
+    {
+      "id": 1019,
+      "fecha": "2026-11-20",
+      "id37usuario": 6,
+      "cliente": "Sofía Vargas",
+      "items": [
+        {
+          "id37vino": 5,
+          "nombre": "Noche de Barrica",
+          "precio": 720,
+          "cantidad": 1
+        }
+      ],
+      "total": 720,
+      "estado": "Pagado"
+    },
+    {
+      "id": 1018,
+      "fecha": "2026-11-12",
+      "id37usuario": 5,
+      "cliente": "Diego Paz",
+      "items": [
+        {
+          "id37vino": 1,
+          "nombre": "Sangre Noble",
+          "precio": 480,
+          "cantidad": 1
+        },
+        {
+          "id37vino": 7,
+          "nombre": "Marea Clara",
+          "precio": 320,
+          "cantidad": 1
+        }
+      ],
+      "total": 800,
+      "estado": "Pagado"
+    },
+    {
+      "id": 1017,
+      "fecha": "2026-11-05",
+      "id37usuario": 4,
+      "cliente": "Carla Méndez",
+      "items": [
+        {
+          "id37vino": 3,
+          "nombre": "Altura 1.800",
+          "precio": 260,
+          "cantidad": 3
+        },
+        {
+          "id37vino": 6,
+          "nombre": "Fogón",
+          "precio": 190,
+          "cantidad": 1
+        }
+      ],
+      "total": 970,
+      "estado": "Enviado"
+    },
+    {
+      "id": 1016,
+      "fecha": "2026-10-30",
+      "id37usuario": 3,
+      "cliente": "Luis Fernández",
+      "items": [
+        {
+          "id37vino": 10,
+          "nombre": "Pétalo",
+          "precio": 210,
+          "cantidad": 2
+        },
+        {
+          "id37vino": 11,
+          "nombre": "Flor de Valle",
+          "precio": 240,
+          "cantidad": 1
+        }
+      ],
+      "total": 660,
+      "estado": "Entregado"
+    },
+    {
+      "id": 1015,
+      "fecha": "2026-10-22",
+      "id37usuario": 2,
+      "cliente": "Ana Rojas",
+      "items": [
+        {
+          "id37vino": 1,
+          "nombre": "Sangre Noble",
+          "precio": 480,
+          "cantidad": 2
+        }
+      ],
+      "total": 960,
+      "estado": "Entregado"
+    },
+    {
+      "id": 1014,
+      "fecha": "2026-10-13",
+      "id37usuario": 6,
+      "cliente": "Sofía Vargas",
+      "items": [
+        {
+          "id37vino": 7,
+          "nombre": "Marea Clara",
+          "precio": 320,
+          "cantidad": 2
+        },
+        {
+          "id37vino": 9,
+          "nombre": "Moscatel de Altura",
+          "precio": 230,
+          "cantidad": 2
+        }
+      ],
+      "total": 1100,
+      "estado": "Entregado"
+    },
+    {
+      "id": 1013,
+      "fecha": "2026-10-04",
+      "id37usuario": 5,
+      "cliente": "Diego Paz",
+      "items": [
+        {
+          "id37vino": 3,
+          "nombre": "Altura 1.800",
+          "precio": 260,
+          "cantidad": 2
+        },
+        {
+          "id37vino": 12,
+          "nombre": "Burbuja Alta",
+          "precio": 290,
+          "cantidad": 1
+        }
+      ],
+      "total": 810,
+      "estado": "Entregado"
+    },
+    {
+      "id": 1012,
+      "fecha": "2026-09-26",
+      "id37usuario": 4,
+      "cliente": "Carla Méndez",
+      "items": [
+        {
+          "id37vino": 2,
+          "nombre": "Umbral",
+          "precio": 640,
+          "cantidad": 1
+        }
+      ],
+      "total": 640,
+      "estado": "Entregado"
+    },
+    {
+      "id": 1011,
+      "fecha": "2026-09-17",
+      "id37usuario": 3,
+      "cliente": "Luis Fernández",
+      "items": [
+        {
+          "id37vino": 6,
+          "nombre": "Fogón",
+          "precio": 190,
+          "cantidad": 3
+        },
+        {
+          "id37vino": 10,
+          "nombre": "Pétalo",
+          "precio": 210,
+          "cantidad": 1
+        }
+      ],
+      "total": 780,
+      "estado": "Entregado"
+    },
+    {
+      "id": 1010,
+      "fecha": "2026-09-08",
+      "id37usuario": 2,
+      "cliente": "Ana Rojas",
+      "items": [
+        {
+          "id37vino": 1,
+          "nombre": "Sangre Noble",
+          "precio": 480,
+          "cantidad": 2
+        },
+        {
+          "id37vino": 3,
+          "nombre": "Altura 1.800",
+          "precio": 260,
+          "cantidad": 1
+        }
+      ],
+      "total": 1220,
+      "estado": "Entregado"
+    },
+    {
+      "id": 1009,
+      "fecha": "2026-08-30",
+      "id37usuario": 6,
+      "cliente": "Sofía Vargas",
+      "items": [
+        {
+          "id37vino": 12,
+          "nombre": "Burbuja Alta",
+          "precio": 290,
+          "cantidad": 2
+        }
+      ],
+      "total": 580,
+      "estado": "Cancelado"
+    },
+    {
+      "id": 1008,
+      "fecha": "2026-08-19",
+      "id37usuario": 5,
+      "cliente": "Diego Paz",
+      "items": [
+        {
+          "id37vino": 3,
+          "nombre": "Altura 1.800",
+          "precio": 260,
+          "cantidad": 4
+        }
+      ],
+      "total": 1040,
+      "estado": "Entregado"
+    },
+    {
+      "id": 1007,
+      "fecha": "2026-08-06",
+      "id37usuario": 4,
+      "cliente": "Carla Méndez",
+      "items": [
+        {
+          "id37vino": 7,
+          "nombre": "Marea Clara",
+          "precio": 320,
+          "cantidad": 3
+        }
+      ],
+      "total": 960,
+      "estado": "Entregado"
+    },
+    {
+      "id": 1006,
+      "fecha": "2026-07-28",
+      "id37usuario": 3,
+      "cliente": "Luis Fernández",
+      "items": [
+        {
+          "id37vino": 5,
+          "nombre": "Noche de Barrica",
+          "precio": 720,
+          "cantidad": 1
+        },
+        {
+          "id37vino": 1,
+          "nombre": "Sangre Noble",
+          "precio": 480,
+          "cantidad": 1
+        }
+      ],
+      "total": 1200,
+      "estado": "Entregado"
+    },
+    {
+      "id": 1005,
+      "fecha": "2026-07-15",
+      "id37usuario": 2,
+      "cliente": "Ana Rojas",
+      "items": [
+        {
+          "id37vino": 10,
+          "nombre": "Pétalo",
+          "precio": 210,
+          "cantidad": 3
+        }
+      ],
+      "total": 630,
+      "estado": "Entregado"
+    },
+    {
+      "id": 1004,
+      "fecha": "2026-07-03",
+      "id37usuario": 6,
+      "cliente": "Sofía Vargas",
+      "items": [
+        {
+          "id37vino": 3,
+          "nombre": "Altura 1.800",
+          "precio": 260,
+          "cantidad": 2
+        },
+        {
+          "id37vino": 6,
+          "nombre": "Fogón",
+          "precio": 190,
+          "cantidad": 2
+        }
+      ],
+      "total": 900,
+      "estado": "Entregado"
+    },
+    {
+      "id": 1003,
+      "fecha": "2026-06-25",
+      "id37usuario": 5,
+      "cliente": "Diego Paz",
+      "items": [
+        {
+          "id37vino": 1,
+          "nombre": "Sangre Noble",
+          "precio": 480,
+          "cantidad": 1
+        }
+      ],
+      "total": 480,
+      "estado": "Entregado"
+    },
+    {
+      "id": 1002,
+      "fecha": "2026-06-12",
+      "id37usuario": 4,
+      "cliente": "Carla Méndez",
+      "items": [
+        {
+          "id37vino": 7,
+          "nombre": "Marea Clara",
+          "precio": 320,
+          "cantidad": 2
+        },
+        {
+          "id37vino": 10,
+          "nombre": "Pétalo",
+          "precio": 210,
+          "cantidad": 2
+        }
+      ],
+      "total": 1060,
+      "estado": "Entregado"
+    },
+    {
+      "id": 1001,
+      "fecha": "2026-06-04",
+      "id37usuario": 3,
+      "cliente": "Luis Fernández",
+      "items": [
+        {
+          "id37vino": 3,
+          "nombre": "Altura 1.800",
+          "precio": 260,
+          "cantidad": 3
+        }
+      ],
+      "total": 780,
+      "estado": "Entregado"
+    }
+  ],
+  "catas": [
+    {
+      "id": 1,
+      "titulo": "Noche de Malbec",
+      "fecha": "2026-11-14",
+      "hora": "19:00",
+      "lugar": "Sala Tinta, Sucre",
+      "cupos": 20,
+      "inscritos": 20,
+      "precio": 120,
+      "tipo": "Tinto",
+      "descripcion": "Probamos cinco malbec de distintas alturas."
+    },
+    {
+      "id": 2,
+      "titulo": "Cata de tintos de altura",
+      "fecha": "2026-12-03",
+      "hora": "19:00",
+      "lugar": "Sala Tinta, Sucre",
+      "cupos": 20,
+      "inscritos": 12,
+      "precio": 150,
+      "tipo": "Tinto",
+      "descripcion": "Seis tintos de Tarija para probar sin ver la etiqueta. Te guía un sommelier."
+    },
+    {
+      "id": 3,
+      "titulo": "Maridaje con quesos",
+      "fecha": "2026-12-10",
+      "hora": "18:30",
+      "lugar": "Sala Tinta, Sucre",
+      "cupos": 16,
+      "inscritos": 16,
+      "precio": 180,
+      "tipo": "Blanco",
+      "descripcion": "Blancos y rosados con quesos artesanales de Chuquisaca."
+    },
+    {
+      "id": 4,
+      "titulo": "Taller: leer el color",
+      "fecha": "2026-12-17",
+      "hora": "17:00",
+      "lugar": "En línea",
+      "cupos": 50,
+      "inscritos": 9,
+      "precio": 0,
+      "tipo": "Rosado",
+      "descripcion": "Aprende a saber la edad y el cuerpo de un vino mirando su color."
+    },
+    {
+      "id": 5,
+      "titulo": "Brindis de fin de año",
+      "fecha": "2026-12-29",
+      "hora": "20:00",
+      "lugar": "Terraza Tinta, Sucre",
+      "cupos": 30,
+      "inscritos": 7,
+      "precio": 220,
+      "tipo": "Espumante",
+      "descripcion": "Espumantes bolivianos y bocaditos para cerrar el año."
+    },
+    {
+      "id": 6,
+      "titulo": "Vendimia en Tarija",
+      "fecha": "2027-02-20",
+      "hora": "08:00",
+      "lugar": "Valle de la Concepción, Tarija",
+      "cupos": 12,
+      "inscritos": 3,
+      "precio": 950,
+      "tipo": "Tinto",
+      "descripcion": "Viaje de un día a una bodega en época de cosecha. Incluye almuerzo."
+    }
+  ],
+  "reservas": [
+    {
+      "id37cata": 2,
+      "id37usuario": 2
+    }
+  ],
+  "horarios": [
+    {
+      "dia": "Lunes",
+      "abre": "",
+      "cierra": "",
+      "cerrado": true
+    },
+    {
+      "dia": "Martes",
+      "abre": "10:00",
+      "cierra": "20:00",
+      "cerrado": false
+    },
+    {
+      "dia": "Miércoles",
+      "abre": "10:00",
+      "cierra": "20:00",
+      "cerrado": false
+    },
+    {
+      "dia": "Jueves",
+      "abre": "10:00",
+      "cierra": "20:00",
+      "cerrado": false
+    },
+    {
+      "dia": "Viernes",
+      "abre": "10:00",
+      "cierra": "22:00",
+      "cerrado": false
+    },
+    {
+      "dia": "Sábado",
+      "abre": "11:00",
+      "cierra": "22:00",
+      "cerrado": false
+    },
+    {
+      "dia": "Domingo",
+      "abre": "11:00",
+      "cierra": "16:00",
+      "cerrado": false
+    }
+  ],
+  "usuarios": [
+    {
+      "id": 1,
+      "nombre": "Valeria Ortiz",
+      "correo": "admin@tinta.bo",
+      "clave": "b32a053dfb07b7c8f27dc46acf338d90:6dd432140c1620ee7877fdf2ff320fe2573c40dcb688b78f1f27a2332a952e2d",
+      "rol": "administrador"
+    },
+    {
+      "id": 2,
+      "nombre": "Ana Rojas",
+      "correo": "cliente@tinta.bo",
+      "clave": "e572dfae1fae424ee71ab60e6adf5ddc:6d1d311335acbef5da918cbb8a7fb8e043f96dab352243e854bc59741fd2e54f",
+      "rol": "usuario"
+    },
+    {
+      "id": 3,
+      "nombre": "Luis Fernández",
+      "correo": "luis@correo.com",
+      "clave": "6e0befba8525306ef5c245927ab9cf44:9f304eb99a85b4123d8175d17d5d4d09c3510a0d30fd11866068f0969d898c35",
+      "rol": "usuario"
+    },
+    {
+      "id": 4,
+      "nombre": "Carla Méndez",
+      "correo": "carla@correo.com",
+      "clave": "d14ff740618e5880aaec5c4ae47ec06e:31df4a74dd726c7d3337c1cd85ef4ac27db577d15f69f35f156d81a23c1ff148",
+      "rol": "usuario"
+    },
+    {
+      "id": 5,
+      "nombre": "Diego Paz",
+      "correo": "diego@correo.com",
+      "clave": "4661fefe4e656dc54477d0df872c21e5:eb221b9c63a71f848e4fe65fb97cd0abca953d87d65957405598e28a3a3fb0ff",
+      "rol": "usuario"
+    },
+    {
+      "id": 6,
+      "nombre": "Sofía Vargas",
+      "correo": "sofia@correo.com",
+      "clave": "e5799d5d0692eb6e12e49446643df674:223a1836b4e02754f96d48c9d30fd2dba870767a997ddd94c94843ce6ccd9904",
+      "rol": "usuario"
+    }
+  ],
+  "mensajes": []
+}
